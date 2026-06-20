@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Vendas - Superstore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>Superstore Admin</h2>
+        <ul>
+            <li class="active"><a href="#"> Dashboard</a></li>
+            <li><a href="#"> Produtos</a></li>
+            <li><a href="#"> Clientes</a></li>
+            <li><a href="#"> Configurações</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Painel Avançado de Vendas</h1>
+            <p>Análise de dados extraídos via SQL Server / SQLite</p>
+        </header>
+
+        <div class="kpi-container">
+            <div class="card card-blue">
+                <h3>Faturamento Total</h3>
+                <p class="value">$ 2.297.200,86</p>
+                <span class="subtext">Volume global de vendas</span>
+            </div>
+            <div class="card card-green">
+                <h3>Lucro Líquido</h3>
+                <p class="value">$ 286.397,02</p>
+                <span class="subtext">Margem operacional total</span>
+            </div>
+            <div class="card card-orange">
+                <h3>Desconto Médio</h3>
+                <p class="value">15,62%</p>
+                <span class="subtext">Média aplicada por item</span>
+            </div>
+        </div>
+
+        <div class="data-section">
+            
+            <div class="table-container">
+                <h2>Top 5 Estados Compradores</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Posição</th>
+                            <th>Estado</th>
+                            <th>Itens Vendidos</th>
+                            <th>Total Faturado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1º</td>
+                            <td>California</td>
+                            <td>2.001</td>
+                            <td class="bold">$ 457.687,63</td>
+                        </tr>
+                        <tr>
+                            <td>2º</td>
+                            <td>New York</td>
+                            <td>1.128</td>
+                            <td class="bold">$ 310.876,27</td>
+                        </tr>
+                        <tr>
+                            <td>3º</td>
+                            <td>Texas</td>
+                            <td>985</td>
+                            <td class="bold">$ 170.188,04</td>
+                        </tr>
+                        <tr>
+                            <td>4º</td>
+                            <td>Washington</td>
+                            <td>506</td>
+                            <td class="bold">$ 138.641,27</td>
+                        </tr>
+                        <tr>
+                            <td>5º</td>
+                            <td>Pennsylvania</td>
+                            <td>587</td>
+                            <td class="bold">$ 116.511,91</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-container">
+                <h2>Desempenho por Categoria</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Categoria</th>
+                            <th>Vendas Totais</th>
+                            <th>Lucro Total</th>
+                            <th>Eficiência</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td> Technology</td>
+                            <td>$ 836.154,03</td>
+                            <td class="text-green bold">$ 145.454,94</td>
+                            <td><span class="badge badge-high">Alta</span></td>
+                        </tr>
+                        <tr>
+                            <td> Office Supplies</td>
+                            <td>$ 719.047,03</td>
+                            <td class="text-green bold">$ 122.490,80</td>
+                            <td><span class="badge badge-high">Alta</span></td>
+                        </tr>
+                        <tr>
+                            <td> Furniture</td>
+                            <td>$ 741.999,79</td>
+                            <td class="text-danger bold">$ 18.451,27</td>
+                            <td><span class="badge badge-low">Alerta</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

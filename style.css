@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Estilização do Menu Lateral */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #1e293b;
+    color: #fff;
+    position: fixed;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #38bdf8;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 16px;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover, .sidebar ul li.active a {
+    background-color: #334155;
+    color: #fff;
+    border-left: 4px solid #38bdf8;
+}
+
+/* Área do Conteúdo Principal */
+.main-content {
+    margin-left: 260px;
+    flex: 1;
+    padding: 40px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #0f172a;
+}
+
+header p {
+    color: #64748b;
+    margin-top: 5px;
+}
+
+/* Container de Cards KPIs */
+.kpi-container {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.card {
+    flex: 1;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #ddd;
+}
+
+.card h3 {
+    font-size: 14px;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.card .value {
+    font-size: 26px;
+    font-weight: bold;
+    color: #0f172a;
+    margin-bottom: 5px;
+}
+
+.card .subtext {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* Cores customizadas para o topo dos cards */
+.card-blue { border-top-color: #38bdf8; }
+.card-green { border-top-color: #10b981; }
+.card-orange { border-top-color: #f59e0b; }
+
+/* Seção de Tabelas */
+.data-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.table-container {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.table-container h2 {
+    font-size: 18px;
+    color: #0f172a;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #f8fafc;
+    color: #64748b;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Classes Utilitárias */
+.bold { font-weight: bold; }
+.text-green { color: #10b981; }
+.text-danger { color: #ef4444; }
+
+/* Badges de Alerta/Status */
+.badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge-high {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.badge-low {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
